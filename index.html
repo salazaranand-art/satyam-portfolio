@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satyam Anand | Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-hover: #0284c7;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 8%;
+            background: rgba(15, 23, 42, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #334155;
+        }
+        .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: var(--accent);
+        }
+        .nav-links a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+        /* Hero Section */
+        .hero {
+            padding: 5rem 8%;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.8rem;
+        }
+        .hero h1 span {
+            color: var(--accent);
+        }
+        .hero p {
+            color: var(--text-muted);
+            font-size: 1.15rem;
+            margin-bottom: 2rem;
+        }
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.8rem;
+            background: var(--accent);
+            color: #0f172a;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background 0.3s;
+            margin: 0.4rem;
+        }
+        .btn:hover {
+            background: var(--accent-hover);
+            color: #fff;
+        }
+        .btn-outline {
+            background: transparent;
+            border: 1px solid var(--accent);
+            color: var(--accent);
+        }
+        /* Sections */
+        section {
+            padding: 4rem 8%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        h2 {
+            font-size: 1.9rem;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--accent);
+            padding-left: 0.8rem;
+        }
+        /* Grid & Cards */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border: 1px solid #334155;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card h3 {
+            color: var(--accent);
+            margin-bottom: 0.6rem;
+        }
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        .tag {
+            display: inline-block;
+            background: #0f172a;
+            color: var(--accent);
+            padding: 0.25rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-top: 0.8rem;
+            margin-right: 0.4rem;
+        }
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid #334155;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 3rem;
+        }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Satyam Anand</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>Hi, I'm <span>Satyam Anand</span></h1>
+        <p>BCA 2nd Semester Student | Aspiring Web Developer & Data Analyst | Hackathon Team Lead</p>
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="card">
+            <p>
+                I am a Bachelor of Computer Applications (BCA) undergraduate building strong foundations in programming, web technologies, and data preparation. With hands-on leadership experience in national-level hackathons and practical problem-solving in C and Python, I am actively seeking internship opportunities in Web Development, Data Analytics, and Software Engineering.
+            </p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Key Highlights & Leadership</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>UIDAI Hackathon — Team Lead</h3>
+                <p>Led team coordination, problem structuring, and real-world dataset preparation during the UIDAI Hackathon challenge.</p>
+                <span class="tag">Leadership</span>
+                <span class="tag">Data Preparation</span>
+            </div>
+            <div class="card">
+                <h3>Algorithmic & C Programming Practice</h3>
+                <p>Solved practical programming and logic exercises focusing on arrays, structures, functions, and core algorithmic thinking.</p>
+                <span class="tag">C Language</span>
+                <span class="tag">Problem Solving</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Personal Portfolio Website</h3>
+                <p>Designed and deployed a responsive single-page portfolio website to showcase academic projects, hackathon leadership, and technical skills.</p>
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+            </div>
+            <div class="card">
+                <h3>Student Performance Data Analysis (Upcoming)</h3>
+                <p>Exploratory data analysis project cleaning and visualizing academic performance datasets to uncover key trends.</p>
+                <span class="tag">Python</span>
+                <span class="tag">Data Analytics</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Programming & Web</h3>
+                <p>C Programming, HTML5, CSS3, Basic JavaScript, Python (Beginner)</p>
+            </div>
+            <div class="card">
+                <h3>Tools & Data</h3>
+                <p>Dataset Cleaning & Preparation, Git & GitHub, MS Excel / Google Sheets</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="card">
+            <p>Interested in collaborating or offering an internship opportunity? Reach out directly:</p>
+            <p style="margin-top: 0.8rem;">
+                <strong>Email:</strong> salazaranand@gmail.com <br>
+                <strong>GitHub:</strong> https://github.com/salazaranand-art <br>
+                <strong>LinkedIn:</strong> https://www.linkedin.com/in/satyam-anand-4b8452402/
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Satyam Anand. Built with HTML, CSS & JavaScript.</p>
+    </footer>
+
+</body>
+</html>
