@@ -148,6 +148,21 @@
             margin-top: 0.8rem;
             margin-right: 0.4rem;
         }
+        .project-links {
+            margin-top: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        .project-links a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.92rem;
+        }
+        .project-links a:hover {
+            text-decoration: underline;
+        }
         /* Footer */
         footer {
             text-align: center;
@@ -193,7 +208,7 @@
 
     <div class="hero">
         <h1>Hi, I'm <span>Satyam Anand</span></h1>
-       <p>BCA 2nd Semester Student | Aspiring Web Developer & Data Analyst | UIDAI Data Hackathon 2026 — Team Lead</p>
+        <p>BCA 2nd Semester Student | Aspiring Web Developer & Data Analyst | UIDAI Data Hackathon 2026 — Team Lead</p>
         <a href="#projects" class="btn">View My Work</a>
         <a href="#contact" class="btn btn-outline">Contact Me</a>
     </div>
@@ -202,7 +217,7 @@
         <h2>About Me</h2>
         <div class="card">
             <p>
-                I am a Bachelor of Computer Applications (BCA) undergraduate building strong foundations in programming, web technologies, and data preparation. With hands-on team leadership experience in the UIDAI Data Hackathon 2026 and practical problem-solving in C and Python, I am actively seeking internship opportunities in Web Development, Data Analytics, and Software Engineering.
+                I am a Bachelor of Computer Applications (BCA) undergraduate building strong foundations in programming, web technologies, and data preparation. With hands-on team leadership experience in the UIDAI Data Hackathon 2026 and practical problem-solving in C, Python, and JavaScript, I am actively seeking internship opportunities in Web Development, Data Analytics, and Software Engineering.
             </p>
         </div>
     </section>
@@ -211,12 +226,12 @@
         <h2>Key Highlights & Leadership</h2>
         <div class="grid">
             <div class="card">
-    <h3>UIDAI Data Hackathon 2026 — Team Lead</h3>
-    <p>Led a four-member team in the UIDAI Data Hackathon 2026, coordinating tasks and contributing to the cleaning and merging of 20,000+ government dataset rows using Python, Pandas, NumPy and Excel. Completed data preparation two days ahead of schedule.</p>
-    <span class="tag">Team Leadership</span>
-    <span class="tag">Python & Pandas</span>
-    <span class="tag">Data Preparation</span>
-</div>
+                <h3>UIDAI Data Hackathon 2026 — Team Lead</h3>
+                <p>Led a four-member team, coordinated task allocation, and contributed to cleaning and merging 20,000+ rows of government data using Python, Pandas, NumPy and Excel. Completed data preparation two days ahead of schedule.</p>
+                <span class="tag">Team Leadership</span>
+                <span class="tag">Python & Pandas</span>
+                <span class="tag">Data Preparation</span>
+            </div>
             <div class="card">
                 <h3>Algorithmic & C Programming Practice</h3>
                 <p>Solved practical programming and logic exercises focusing on arrays, structures, functions, and core algorithmic thinking.</p>
@@ -230,22 +245,39 @@
         <h2>Projects</h2>
         <div class="grid">
             <div class="card">
-                <h3>Personal Portfolio Website</h3>
-                <p>Designed and deployed a responsive single-page portfolio website with mobile navigation to showcase projects, leadership, and skills.</p>
+                <h3>Student Task & Performance Tracker</h3>
+                <p>Built an interactive study task management application that allows users to create, edit, delete and complete tasks, organize them by subject, filter task lists, and monitor completion metrics. Uses browser localStorage to persist tasks without a backend.</p>
                 <span class="tag">HTML5</span>
                 <span class="tag">CSS3</span>
                 <span class="tag">JavaScript</span>
-                <br><br>
-                <a href="https://github.com/salazaranand-art/satyam-portfolio" target="_blank" style="color: #38bdf8; text-decoration: none; font-weight: bold;">View Source Code →</a>
+                <span class="tag">localStorage</span>
+                <div class="project-links">
+                    <a href="https://salazaranand-art.github.io/student-task-tracker/" target="_blank" rel="noopener noreferrer">Live Demo →</a>
+                    <a href="https://github.com/salazaranand-art/student-task-tracker" target="_blank" rel="noopener noreferrer">View Source Code →</a>
+                </div>
             </div>
+
+            <div class="card">
+                <h3>Personal Portfolio Website</h3>
+                <p>Designed and deployed a responsive single-page portfolio website with accessible mobile navigation to showcase projects, leadership, and technical skills.</p>
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+                <div class="project-links">
+                    <a href="https://salazaranand-art.github.io/satyam-portfolio/" target="_blank" rel="noopener noreferrer">Live Website →</a>
+                    <a href="https://github.com/salazaranand-art/satyam-portfolio" target="_blank" rel="noopener noreferrer">View Source Code →</a>
+                </div>
+            </div>
+
             <div class="card">
                 <h3>Student Performance Data Analysis</h3>
-                <p>Exploratory data analysis on a synthetic student dataset using Python (Pandas & Matplotlib) to analyze attendance and study-hour correlations.</p>
+                <p>Exploratory data analysis on a 15-record synthetic student dataset using Python (Pandas & Matplotlib) to analyze attendance and study-hour correlations with academic scores.</p>
                 <span class="tag">Python</span>
                 <span class="tag">Pandas</span>
                 <span class="tag">Matplotlib</span>
-                <br><br>
-                <a href="https://github.com/salazaranand-art/student-performance-analysis" target="_blank" style="color: #38bdf8; text-decoration: none; font-weight: bold;">View on GitHub →</a>
+                <div class="project-links">
+                    <a href="https://github.com/salazaranand-art/student-performance-analysis" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+                </div>
             </div>
         </div>
     </section>
@@ -255,7 +287,7 @@
         <div class="grid">
             <div class="card">
                 <h3>Programming & Web</h3>
-                <p>C Programming, HTML5, CSS3, JavaScript (DOM & Responsive UI), Python (Data Analysis)</p>
+                <p>C Programming, HTML5, CSS3, JavaScript (DOM, CRUD & localStorage), Python (Data Analysis)</p>
             </div>
             <div class="card">
                 <h3>Tools & Data</h3>
@@ -269,9 +301,9 @@
         <div class="card">
             <p>Interested in collaborating or offering an internship opportunity? Reach out directly:</p>
             <p style="margin-top: 0.8rem;">
-                <strong>GitHub:</strong> <a href="https://github.com/salazaranand-art" target="_blank" style="color: #38bdf8;">github.com/salazaranand-art</a> <br>
-                <strong>Email:</strong> salazaranand@gmail.com <br>
-                <strong>LinkedIn:</strong> https://www.linkedin.com/in/satyam-anand-4b8452402/
+                <strong>GitHub:</strong> <a href="https://github.com/salazaranand-art" target="_blank" rel="noopener noreferrer" style="color: #38bdf8;">github.com/salazaranand-art</a> <br>
+                <strong>Email:</strong> your.email@example.com <br>
+                <strong>LinkedIn:</strong> linkedin.com/in/yourusername
             </p>
         </div>
     </section>
@@ -281,21 +313,21 @@
     </footer>
 
     <script>
-    const menuBtn = document.getElementById('menuBtn');
-    const navLinks = document.getElementById('navLinks');
+        const menuBtn = document.getElementById('menuBtn');
+        const navLinks = document.getElementById('navLinks');
 
-    menuBtn.addEventListener('click', () => {
-        const isOpen = navLinks.classList.toggle('active');
-        menuBtn.setAttribute('aria-expanded', isOpen);
-    });
-
-    navLinks.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-            navLinks.classList.remove('active');
-            menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.addEventListener('click', () => {
+            const isOpen = navLinks.classList.toggle('active');
+            menuBtn.setAttribute('aria-expanded', isOpen);
         });
-    });
-</script>
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+    </script>
 
 </body>
 </html>
